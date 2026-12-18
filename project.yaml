@@ -1,0 +1,63 @@
+name: Project Solana
+active_sprint: Sprint 03
+disciplines:
+  - id: design
+    title: Design
+    h: 292
+    c: 0.16
+    icon: design
+  - id: developer
+    title: Programming
+    h: 248
+    c: 0.17
+    icon: developer
+  - id: graphics
+    title: Graphics
+    h: 68
+    c: 0.16
+    icon: graphics
+  - id: audio
+    title: Audio
+    h: 35
+    c: 0.17
+    icon: audio
+  - id: qa
+    title: QA
+    h: 162
+    c: 0.15
+    icon: qa
+columns:
+  - id: planned
+    title: Planned
+    icon: ◌
+  - id: ongoing
+    title: Ongoing
+    icon: ◐
+  - id: completed
+    title: Completed
+    icon: ✓
+team:
+  - name: Kerem
+    init: KE
+    color: "#8b5cf6"
+    role: Lead Game Designer
+  - name: Deniz
+    init: DE
+    color: "#0ea5e9"
+    role: Gameplay Programmer
+  - name: Zeynep
+    init: ZE
+    color: "#ec4899"
+    role: Art Director
+  - name: Burak
+    init: BU
+    color: "#f59e0b"
+    role: Environment Artist
+  - name: Selin
+    init: SE
+    color: "#e11d48"
+    role: Audio Director
+  - name: Arda
+    init: AR
+    color: "#10b981"
+    role: QA Lead

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#130b24"/>
+      <stop offset="50%" stop-color="#2b124c"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="camilaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="diegoGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+
+  <!-- Header -->
+  <text x="64" y="66" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="28" font-weight="800" letter-spacing="2">PROJECT SOLANA · DUAL PROTAGONIST DOSSIER</text>
+  <text x="64" y="94" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="14" letter-spacing="1.2">CONCEPT REFERENCE SHEET · TRUST &amp; CO-OP HEIST SYNERGY</text>
+
+  <!-- Card 1: Camila Reyes -->
+  <g transform="translate(64, 128)">
+    <rect width="556" height="528" rx="22" fill="#0f172a" fill-opacity="0.85" stroke="#ec4899" stroke-opacity="0.5" stroke-width="1.5"/>
+    <!-- Portrait Backdrop -->
+    <rect x="24" y="24" width="508" height="236" rx="16" fill="url(#camilaGrad)" opacity="0.9"/>
+    <!-- Stylized Silhouette Portrait -->
+    <g fill="#140b2d">
+      <circle cx="278" cy="112" r="44"/>
+      <path d="M232 104 Q226 155 242 186 L314 186 Q330 155 324 104 Q310 66 278 66 Q246 66 232 104 Z"/>
+      <path d="M188 260 Q206 184 278 184 Q350 184 368 260 Z"/>
+    </g>
+    <!-- Sunglasses Accent -->
+    <rect x="252" y="102" width="22" height="10" rx="3" fill="#22d3ee"/>
+    <rect x="282" y="102" width="22" height="10" rx="3" fill="#22d3ee"/>
+    <line x1="274" y1="106" x2="282" y2="106" stroke="#22d3ee" stroke-width="2"/>
+
+    <text x="28" y="298" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="800">CAMILA REYES</text>
+    <text x="28" y="324" fill="#f472b6" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">STRATEJİST · SOSYAL MÜHENDİS</text>
+    <text x="28" y="354" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="13.5">Özel Yetenek: Cold Read — Güvenlik kameraları &amp; devriye rotası taraması</text>
+
+    <!-- Stat Bars -->
+    <g transform="translate(28, 384)" font-family="Segoe UI, sans-serif" font-size="12" fill="#94a3b8">
+      <text x="0" y="12">GİZLİLİK &amp; HACK</text>
+      <rect x="160" y="2" width="340" height="10" rx="5" fill="#1e293b"/>
+      <rect x="160" y="2" width="310" height="10" rx="5" fill="#ec4899"/>
+
+      <text x="0" y="44">SOSYAL MÜHENDİSLİK</text>
+      <rect x="160" y="34" width="340" height="10" rx="5" fill="#1e293b"/>
+      <rect x="160" y="34" width="295" height="10" rx="5" fill="#f472b6"/>
+
+      <text x="0" y="76">ÇEVİK SÜRÜŞ</text>
+      <rect x="160" y="66" width="340" height="10" rx="5" fill="#1e293b"/>
+      <rect x="160" y="66" width="260" height="10" rx="5" fill="#fb923c"/>
+
+      <text x="0" y="108">AĞIR ÇATIŞMA</text>
+      <rect x="160" y="98" width="340" height="10" rx="5" fill="#1e293b"/>
+      <rect x="160" y="98" width="210" height="10" rx="5" fill="#94a3b8"/>
+    </g>
+  </g>
+
+  <!-- Card 2: Diego Mercer -->
+  <g transform="translate(660, 128)">
+    <rect width="556" height="528" rx="22" fill="#0f172a" fill-opacity="0.85" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1.5"/>
+    <!-- Portrait Backdrop -->
+    <rect x="24" y="24" width="508" height="236" rx="16" fill="url(#diegoGrad)" opacity="0.9"/>
+    <!-- Stylized Silhouette Portrait -->
+    <g fill="#0c1222">
+      <circle cx="278" cy="108" r="44"/>
+      <path d="M174 260 Q196 176 278 176 Q360 176 382 260 Z"/>
+      <path d="M244 128 Q278 156 312 128 Q304 156 278 162 Q252 156 244 128 Z"/>
+    </g>
+    <!-- Tropical Collar Accent -->
+    <polygon points="250,180 278,225 306,180" fill="#fb923c" opacity="0.8"/>
+
+    <text x="28" y="298" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="800">DIEGO MERCER</text>
+    <text x="28" y="324" fill="#38bdf8" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">SÜRÜCÜ · SAHA OPERATÖRÜ</text>
+    <text x="28" y="354" fill="#cbd5e1" font-family="Segoe UI, Inter, sans-serif" font-size="13.5">Özel Yetenek: Redline Focus — Sürüşte %35 zaman yavaşlatma &amp; stabilite</text>
+
+    <!-- Stat Bars -->
+    <g transform="translate(28, 384)" font-family="Segoe UI, sans-serif" font-size="12" fill="#94a3b8">
+      <text x="0" y="12">YÜKSEK HIZ SÜRÜŞ</text>
+      <rect x="160" y="2" width="340" height="10" rx="5" fill="#1e293b"/>
+      <rect x="160" y="2" width="322" height="10" rx="5" fill="#22d3ee"/>
+
+      <text x="0" y="44">AĞIR ÇATIŞMA &amp; TAKTİK</text>
+      <rect x="160" y="34" width="340" height="10" rx="5" fill="#1e293b"/>
+      <rect x="160" y="34" width="300" height="10" rx="5" fill="#3b82f6"/>
+
+      <text x="0" y="76">DENİZ &amp; AIRBOAT</text>
+      <rect x="160" y="66" width="340" height="10" rx="5" fill="#1e293b"/>
+      <rect x="160" y="66" width="286" height="10" rx="5" fill="#38bdf8"/>
+
+      <text x="0" y="108">GİZLİLİK &amp; HACK</text>
+      <rect x="160" y="98" width="340" height="10" rx="5" fill="#1e293b"/>
+      <rect x="160" y="98" width="195" height="10" rx="5" fill="#94a3b8"/>
+    </g>
+  </g>
+</svg>
